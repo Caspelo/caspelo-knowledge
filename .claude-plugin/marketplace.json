@@ -1,0 +1,14 @@
+{
+  "name": "caspelo-knowledge",
+  "description": "Caspelo's internal Claude plugins",
+  "owner": {
+    "name": "Linards Ozoliņš"
+  },
+  "plugins": [
+    {
+      "name": "caspelo",
+      "source": "./plugins/caspelo",
+      "description": "Caspelo skills: company context, outreach and Latvian copy"
+    }
+  ]
+}

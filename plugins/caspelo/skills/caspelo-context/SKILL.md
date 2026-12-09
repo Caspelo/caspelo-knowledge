@@ -15,8 +15,9 @@ Caspelo (caspelo.eu, SIA "Caspelo") is a GEO-first agency. The core service is g
 
 ## Team
 
-- Linards Ozoliņš: CEO and lead developer.
-- Kārlis Jānis Eida: co-founder, handles sales.
+- Linards Ozoliņš: co-founder, CEO; client communication and lead generation.
+- Kārlis Jānis Eida: co-founder, sales.
+- Mārtiņš Piternieks: co-founder, developer.
 
 ## Direction
 

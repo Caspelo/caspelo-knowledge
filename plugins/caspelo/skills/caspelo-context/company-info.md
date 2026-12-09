@@ -12,10 +12,10 @@ Last updated: 9 Dec 2026.
 | Brand name | Caspelo |
 | Registration number | 40203773147 |
 | Registration date | 24.08.2026 |
-| Legal address | Elizabetes iela 67–9, Rīga, LV-1050 (**outdated, must be changed with the Uzņēmumu reģistrs**) |
+| Legal address | Elizabetes iela 67–9, Rīga, LV-1050 |
 | Actual address | None. No office. Listed as Rīga, Latvia with no street address. |
 | VAT (PVN) number | None (business.gov.lv shows "Nav pieejams") |
-| NACE code | 62.10 Datorprogrammēšana (**to add: 73.11 Reklāmas aģentūru darbība as the main activity**) |
+| NACE code | 62.10 Datorprogrammēšana |
 
 ## Contact
 
@@ -25,16 +25,15 @@ Last updated: 9 Dec 2026.
 | Email | info@caspelo.eu |
 | Phone | +371 26868780 |
 | Location | Rīga, Latvia (service area: Latvia) |
-| Hours | Monday to Friday 09:00–19:00, Saturday and Sunday closed |
+| Hours | Every day, Monday to Sunday, 09:00–19:00 |
 
 ## Team
 
 | Name | Role |
 |---|---|
-| Linards Ozoliņš | CEO, lead developer |
+| Linards Ozoliņš | Co-founder, CEO; client communication and lead generation |
 | Kārlis Jānis Eida | Co-founder, sales |
-
-The website's JSON-LD also lists Mārtiņš Piternieks as CTO. Confirm and add him here if correct.
+| Mārtiņš Piternieks | Co-founder, developer |
 
 ## Online profiles
 
@@ -43,7 +42,7 @@ The website's JSON-LD also lists Mārtiņš Piternieks as CTO. Confirm and add h
 | LinkedIn | https://www.linkedin.com/company/caspelo-eu/ |
 | Facebook | https://www.facebook.com/people/Caspelo/61596306783499/ |
 | Instagram | https://www.instagram.com/caspelo.eu/ |
-| Google Business Profile | Not verified yet (add the Maps share link once it is) |
+| Google Business Profile | Maps link to be added once the profile is verified |
 
 ## Category
 
@@ -106,21 +105,3 @@ For English pages and international directories. On LinkedIn and Facebook, repla
 ## Specialties (LinkedIn, Facebook)
 
 Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Search Engine Optimization (SEO), Mākslīgā intelekta redzamības optimizācija, Meklētājprogrammu optimizācija, Digitālais mārketings, Local SEO, Technical SEO, AI Visibility Monitoring, AI Search Optimization, ChatGPT optimizācija, Google Business Profile optimizācija, Satura mārketings, Schema Markup / Strukturētie dati
-
-## Listings status
-
-| Platform | Status |
-|---|---|
-| caspelo.eu | Footer with reg. nr. live. JSON-LD live, but still missing `sameAs`, `telephone`, `foundingDate`, the agreed description and a PNG logo. |
-| Firmas.lv | Submitted 9 Dec 2026 |
-| 1188.lv | Submitted 9 Dec 2026 |
-| LinkedIn company page | Done |
-| Facebook page | Done |
-| Google Business Profile | Set up. Verification failed, needs a new video recording. |
-| Business.gov.lv | Check that the profile is published |
-| Google Search Console, Bing Webmaster Tools | To do |
-| Bing Places | To do (import from Google Business Profile once verified) |
-| ZL.lv | To do |
-| 1189.lv, Pilseta24.lv, MaKoRo.lv | To do |
-| Clutch | Later, once 2 to 3 clients can leave reviews |
-| Sortlist, GoodFirms, DesignRush, TechBehemoths | Later, when selling outside Latvia |
